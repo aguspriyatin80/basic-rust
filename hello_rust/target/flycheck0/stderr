@@ -1,0 +1,58 @@
+   0.096623700s  INFO prepare_target{force=false package_id=hello_rust v0.1.0 (C:\Users\agus\Desktop\Belajar Rust\hello_rust) target="hello_rust"}: cargo::core::compiler::fingerprint: fingerprint error for hello_rust v0.1.0 (C:\Users\agus\Desktop\Belajar Rust\hello_rust)/Check { test: false }/TargetInner { name: "hello_rust", doc: true, ..: with_path("C:\\Users\\agus\\Desktop\\Belajar Rust\\hello_rust\\src\\main.rs", Edition2024) }
+   0.097119900s  INFO prepare_target{force=false package_id=hello_rust v0.1.0 (C:\Users\agus\Desktop\Belajar Rust\hello_rust) target="hello_rust"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\agus\Desktop\Belajar Rust\hello_rust\target\debug\.fingerprint\hello_rust-7651b550b4c1358a\bin-hello_rust`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_libgit2_prerelease
+  12: <unknown>
+  13: <unknown>
+  14: <unknown>
+  15: <unknown>
+  16: git_midx_writer_dump
+  17: git_filter_source_repo
+  18: git_midx_writer_dump
+  19: BaseThreadInitThunk
+  20: RtlUserThreadStart
+   2.667595600s  INFO prepare_target{force=false package_id=hello_rust v0.1.0 (C:\Users\agus\Desktop\Belajar Rust\hello_rust) target="hello_rust"}: cargo::core::compiler::fingerprint: fingerprint error for hello_rust v0.1.0 (C:\Users\agus\Desktop\Belajar Rust\hello_rust)/Check { test: true }/TargetInner { name: "hello_rust", doc: true, ..: with_path("C:\\Users\\agus\\Desktop\\Belajar Rust\\hello_rust\\src\\main.rs", Edition2024) }
+   2.667781900s  INFO prepare_target{force=false package_id=hello_rust v0.1.0 (C:\Users\agus\Desktop\Belajar Rust\hello_rust) target="hello_rust"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\agus\Desktop\Belajar Rust\hello_rust\target\debug\.fingerprint\hello_rust-4ff8310b0b7bf0ed\test-bin-hello_rust`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_libgit2_prerelease
+  12: <unknown>
+  13: <unknown>
+  14: <unknown>
+  15: <unknown>
+  16: git_midx_writer_dump
+  17: git_filter_source_repo
+  18: git_midx_writer_dump
+  19: BaseThreadInitThunk
+  20: RtlUserThreadStart
+    Checking hello_rust v0.1.0 (C:\Users\agus\Desktop\Belajar Rust\hello_rust)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 6.10s
